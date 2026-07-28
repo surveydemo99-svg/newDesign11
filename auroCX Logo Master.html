@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="design_doc_mode" content="canvas" />
+<title>auroCX — Logo Master Artwork</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --teal:oklch(0.58 0.12 200);--teal-strong:oklch(0.52 0.13 205);
+    --ink:oklch(0.24 0.02 250);--ink-soft:oklch(0.50 0.015 250);--faint:oklch(0.64 0.012 250);
+    --line:oklch(0.90 0.006 250);--line-soft:oklch(0.94 0.005 250);--paper:oklch(0.995 0.002 250);
+    --dark:oklch(0.19 0.018 250);--guide:oklch(0.62 0.16 20);
+    --font:"Sora",system-ui,sans-serif;--ui:"Plus Jakarta Sans",system-ui,sans-serif;--mono:"JetBrains Mono",monospace;
+  }
+  body{font-family:var(--ui);background:oklch(0.95 0.004 250);color:var(--ink)}
+  .frame{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px oklch(0.3 0.03 250/0.04),0 10px 34px oklch(0.3 0.05 250/0.07)}
+  .hd{padding:15px 22px;border-bottom:1px solid var(--line-soft);display:flex;align-items:center;justify-content:space-between}
+  .hd .t{font-family:var(--font);font-weight:700;font-size:15px;letter-spacing:-0.01em}
+  .hd .k{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint)}
+  .bd{padding:26px}
+  .title{position:absolute;font-family:var(--font);font-weight:800;letter-spacing:-0.02em}
+  .sub{position:absolute;font-size:14px;color:var(--ink-soft);line-height:1.55;font-family:var(--ui)}
+  .secn{position:absolute;font-family:var(--font);font-weight:700;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint)}
+
+  /* wordmark */
+  .wm{font-family:var(--font);font-weight:700;letter-spacing:-0.02em;display:inline-flex;align-items:center;white-space:nowrap}
+  .wm .auro{color:var(--ink)}
+  .wm .pill{background:var(--teal);color:#fff;border-radius:0.29em;padding:0.05em 0.32em;margin-left:0.16em;font-weight:800}
+  .wm.rev .auro{color:#fff}
+  .wm.mono .auro{color:var(--ink)}.wm.mono .pill{background:var(--ink);color:#fff}
+  .wm.monow .auro{color:#fff}.wm.monow .pill{background:#fff;color:var(--ink)}
+
+  .mono-txt{font-family:var(--mono);font-size:12px;color:var(--ink-soft)}
+  .row{display:flex;align-items:center;gap:10px}
+  .dot{width:34px;height:34px;border-radius:9px;flex:none;border:1px solid oklch(0 0 0/0.08)}
+  .note{font-size:12.5px;color:var(--faint);line-height:1.5}
+  .ok{color:oklch(0.52 0.14 150);font-weight:700}
+  .no{color:oklch(0.55 0.19 25);font-weight:700}
+</style>
+</head>
+<body>
+
+<div class="title" style="left:80px;top:56px;font-size:42px;">auroCX — Master Artwork</div>
+<div class="sub" style="left:82px;top:116px;width:680px;">Primary wordmark: <b>auroCX</b> — “auro” in Sora Bold + “CX” in a teal pill. This sheet defines clear-space, minimum sizing, color, mono &amp; reversed variants, and the favicon set.</div>
+
+<!-- PRIMARY -->
+<div class="secn" style="left:82px;top:196px;">01 · Primary logo</div>
+<div class="frame" style="left:80px;top:230px;width:600px;height:240px;">
+  <div class="hd"><span class="t">Primary — full color</span><span class="k">on light</span></div>
+  <div class="bd" style="display:flex;align-items:center;justify-content:center;height:172px;">
+    <span class="wm" style="font-size:56px;"><span class="auro">auro</span><span class="pill">CX</span></span>
+  </div>
+</div>
+<div class="frame" style="left:700px;top:230px;width:600px;height:240px;background:var(--dark);border-color:transparent;">
+  <div class="hd" style="border-color:oklch(1 0 0/0.08);"><span class="t" style="color:#fff;">Primary — reversed</span><span class="k">on dark</span></div>
+  <div class="bd" style="display:flex;align-items:center;justify-content:center;height:172px;">
+    <span class="wm rev" style="font-size:56px;"><span class="auro">auro</span><span class="pill">CX</span></span>
+  </div>
+</div>
+
+<!-- CLEAR SPACE -->
+<div class="secn" style="left:82px;top:512px;">02 · Clear space</div>
+<div class="frame" style="left:80px;top:546px;width:600px;height:300px;">
+  <div class="hd"><span class="t">Clear space = X</span><span class="k">X = pill height</span></div>
+  <div class="bd" style="height:232px;display:flex;align-items:center;justify-content:center;position:relative;">
+    <!-- guide box -->
+    <div style="position:relative;padding:44px;">
+      <div style="position:absolute;inset:0;border:1.5px dashed var(--guide);border-radius:8px;opacity:0.6;"></div>
+      <!-- inner logo bounds -->
+      <div style="position:relative;border:1px solid var(--line);">
+        <span class="wm" style="font-size:44px;display:block;"><span class="auro">auro</span><span class="pill">CX</span></span>
+      </div>
+      <!-- X markers -->
+      <div style="position:absolute;left:0;top:0;width:44px;height:44px;background:oklch(0.62 0.16 20/0.12);border:1px solid var(--guide);display:grid;place-items:center;font-family:var(--mono);font-size:12px;color:var(--guide);">X</div>
+    </div>
+  </div>
+</div>
+<div class="frame" style="left:700px;top:546px;width:600px;height:300px;">
+  <div class="hd"><span class="t">Minimum size</span><span class="k">legibility floor</span></div>
+  <div class="bd" style="height:232px;display:flex;align-items:center;justify-content:space-around;">
+    <div style="text-align:center;">
+      <span class="wm" style="font-size:22px;"><span class="auro">auro</span><span class="pill">CX</span></span>
+      <div class="note" style="margin-top:14px;">Digital<br><b style="color:var(--ink);">120px</b> wide min<br><span class="mono-txt">(cap height ≥ 14px)</span></div>
+    </div>
+    <div style="width:1px;height:120px;background:var(--line);"></div>
+    <div style="text-align:center;">
+      <span class="wm" style="font-size:16px;"><span class="auro">auro</span><span class="pill">CX</span></span>
+      <div class="note" style="margin-top:14px;">Print<br><b style="color:var(--ink);">22mm</b> wide min<br><span class="mono-txt">(never below)</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- COLOR -->
+<div class="secn" style="left:82px;top:888px;">03 · Color</div>
+<div class="frame" style="left:80px;top:922px;width:600px;height:238px;">
+  <div class="hd"><span class="t">Palette</span><span class="k">hex · oklch</span></div>
+  <div class="bd" style="display:flex;flex-direction:column;gap:14px;">
+    <div class="row"><span class="dot" style="background:oklch(0.58 0.12 200);"></span><div><b>Aura Teal</b> — primary<br><span class="mono-txt">#1499A6 · oklch(0.58 0.12 200)</span></div></div>
+    <div class="row"><span class="dot" style="background:oklch(0.24 0.02 250);"></span><div><b>Ink</b> — wordmark<br><span class="mono-txt">#2B3038 · oklch(0.24 0.02 250)</span></div></div>
+    <div class="row"><span class="dot" style="background:#fff;"></span><div><b>Paper</b> — reversed pill / bg<br><span class="mono-txt">#FFFFFF · oklch(1 0 0)</span></div></div>
+  </div>
+</div>
+
+<!-- MONO -->
+<div class="frame" style="left:700px;top:922px;width:600px;height:238px;">
+  <div class="hd"><span class="t">Mono &amp; single-color</span><span class="k">1-color use</span></div>
+  <div class="bd" style="display:grid;grid-template-columns:1fr 1fr;gap:0;height:170px;">
+    <div style="display:flex;align-items:center;justify-content:center;border-right:1px solid var(--line-soft);"><span class="wm mono" style="font-size:34px;"><span class="auro">auro</span><span class="pill">CX</span></span></div>
+    <div style="display:flex;align-items:center;justify-content:center;background:var(--dark);"><span class="wm monow" style="font-size:34px;"><span class="auro">auro</span><span class="pill">CX</span></span></div>
+  </div>
+</div>
+
+<!-- FAVICON -->
+<div class="secn" style="left:82px;top:1202px;">04 · Favicon / app icon set</div>
+<div class="frame" style="left:80px;top:1236px;width:760px;height:250px;">
+  <div class="hd"><span class="t">App mark — “CX” pill in squircle</span><span class="k">16 · 32 · 48 · 180 · 512</span></div>
+  <div class="bd" style="display:flex;align-items:flex-end;justify-content:center;gap:30px;height:182px;">
+    <div style="text-align:center;"><svg width="16" height="16" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--teal)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff">CX</text></svg><div class="mono-txt" style="margin-top:8px;">16</div></div>
+    <div style="text-align:center;"><svg width="32" height="32" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--teal)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff">CX</text></svg><div class="mono-txt" style="margin-top:8px;">32</div></div>
+    <div style="text-align:center;"><svg width="48" height="48" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--teal)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff">CX</text></svg><div class="mono-txt" style="margin-top:8px;">48</div></div>
+    <div style="text-align:center;"><svg width="72" height="72" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--teal)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff">CX</text></svg><div class="mono-txt" style="margin-top:8px;">180</div></div>
+    <div style="text-align:center;"><svg width="96" height="96" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--teal)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff">CX</text></svg><div class="mono-txt" style="margin-top:8px;">512</div></div>
+  </div>
+</div>
+<div class="frame" style="left:860px;top:1236px;width:440px;height:250px;">
+  <div class="hd"><span class="t">Icon variants</span><span class="k">contexts</span></div>
+  <div class="bd" style="display:flex;align-items:center;justify-content:center;gap:22px;height:182px;">
+    <div style="text-align:center;"><svg width="72" height="72" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--teal)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="#fff">CX</text></svg><div class="mono-txt" style="margin-top:8px;">teal</div></div>
+    <div style="text-align:center;"><svg width="72" height="72" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="var(--dark)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="var(--teal)">CX</text></svg><div class="mono-txt" style="margin-top:8px;">dark</div></div>
+    <div style="text-align:center;"><svg width="72" height="72" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#fff" stroke="var(--line)"/><text x="24" y="32" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="22" fill="var(--teal)">CX</text></svg><div class="mono-txt" style="margin-top:8px;">light</div></div>
+  </div>
+</div>
+
+<!-- DO / DONT -->
+<div class="secn" style="left:82px;top:1528px;">05 · Usage rules</div>
+<div class="frame" style="left:80px;top:1562px;width:600px;height:300px;">
+  <div class="hd"><span class="t">Do</span><span class="k ok" style="color:oklch(0.52 0.14 150);">correct</span></div>
+  <div class="bd" style="display:flex;flex-direction:column;gap:16px;">
+    <div class="row"><span class="ok">✓</span><span class="note">Keep clear space ≥ X (pill height) on all sides.</span></div>
+    <div class="row"><span class="ok">✓</span><span class="note">Use full-color on light, reversed on dark.</span></div>
+    <div class="row"><span class="ok">✓</span><span class="note">Use the CX-pill app mark below 120px wide.</span></div>
+    <div class="row"><span class="ok">✓</span><span class="note">Maintain the teal pill radius (0.29 × font size).</span></div>
+  </div>
+</div>
+<div class="frame" style="left:700px;top:1562px;width:600px;height:300px;">
+  <div class="hd"><span class="t">Don’t</span><span class="k no" style="color:oklch(0.55 0.19 25);">avoid</span></div>
+  <div class="bd" style="display:flex;flex-direction:column;gap:16px;">
+    <div class="row"><span class="no">✕</span><span class="note">Don’t recolor the pill outside brand teal/mono.</span></div>
+    <div class="row"><span class="no">✕</span><span class="note">Don’t stretch, condense, or re-space the wordmark.</span></div>
+    <div class="row"><span class="no">✕</span><span class="note">Don’t place full-color logo on busy/low-contrast bg.</span></div>
+    <div class="row"><span class="no">✕</span><span class="note">Don’t swap the font — “auro” is always Sora Bold.</span></div>
+  </div>
+</div>
+
+</body>
+</html>

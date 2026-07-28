@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="design_doc_mode" content="canvas" />
+<title>auroCX — Typography Master</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --teal:oklch(0.58 0.12 200);--ink:oklch(0.24 0.02 250);--ink-soft:oklch(0.50 0.015 250);--faint:oklch(0.64 0.012 250);
+    --line:oklch(0.90 0.006 250);--line-soft:oklch(0.94 0.005 250);--paper:oklch(0.995 0.002 250);
+    --display:"Sora",system-ui,sans-serif;--ui:"Plus Jakarta Sans",system-ui,sans-serif;--mono:"JetBrains Mono",monospace;
+  }
+  body{font-family:var(--ui);background:oklch(0.95 0.004 250);color:var(--ink)}
+  .frame{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px oklch(0.3 0.03 250/0.04),0 10px 34px oklch(0.3 0.05 250/0.07)}
+  .hd{padding:15px 24px;border-bottom:1px solid var(--line-soft);display:flex;align-items:center;justify-content:space-between}
+  .hd .t{font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:-0.01em}
+  .hd .k{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint)}
+  .bd{padding:24px}
+  .title{position:absolute;font-family:var(--display);font-weight:800;letter-spacing:-0.02em}
+  .sub{position:absolute;font-size:14px;color:var(--ink-soft);line-height:1.55}
+  .secn{position:absolute;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint)}
+  .mono{font-family:var(--mono);font-size:11.5px;color:var(--faint)}
+  .disp{font-family:var(--display)}
+  .specimen{font-family:var(--display);font-weight:800;font-size:120px;letter-spacing:-0.03em;line-height:1;color:var(--ink)}
+  .glyphs{font-family:var(--display);font-size:20px;color:var(--ink-soft);letter-spacing:0.04em;line-height:1.8}
+
+  .scale-row{display:flex;align-items:baseline;gap:20px;padding:13px 0;border-bottom:1px solid var(--line-soft)}
+  .scale-row:last-child{border-bottom:none}
+  .scale-row .lbl{width:150px;flex:none}
+  .scale-row .lbl b{font-family:var(--display);font-weight:700;font-size:13px;display:block}
+  .scale-row .sample{font-family:var(--display);font-weight:700;color:var(--ink);letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+
+  .txt-row{display:flex;align-items:baseline;gap:20px;padding:11px 0;border-bottom:1px solid var(--line-soft)}
+  .txt-row:last-child{border-bottom:none}
+  .txt-row .lbl{width:150px;flex:none}
+  .txt-row .lbl b{font-weight:700;font-size:13px;display:block;font-family:var(--display)}
+  .txt-row .sample{font-family:var(--ui);color:var(--ink);flex:1;min-width:0}
+  .wt{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .wt .g{font-family:var(--display);font-size:44px;color:var(--ink)}
+  .wt .n{font-size:11.5px;color:var(--faint);font-weight:600}
+  .pair{font-family:var(--ui);color:var(--ink-soft);font-size:13.5px;line-height:1.55}
+  .ok{color:oklch(0.52 0.14 150);font-weight:700}.no{color:oklch(0.55 0.19 25);font-weight:700}
+  .note{font-size:12.5px;color:var(--faint);line-height:1.5}
+</style>
+</head>
+<body>
+
+<template id="__bundler_thumbnail" data-bg-color="#f1f3f5">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#f1f3f5"/>
+    <text x="600" y="430" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="150" letter-spacing="-4" fill="#2B3038">Aa</text>
+    <rect x="470" y="500" width="260" height="26" rx="8" fill="#1499A6"/>
+  </svg>
+</template>
+
+<div class="title" style="left:80px;top:56px;font-size:42px;">auroCX — Typography</div>
+<div class="sub" style="left:82px;top:116px;width:700px;">Two typefaces: <b>Sora</b> for display &amp; headings, <b>Plus Jakarta Sans</b> for UI &amp; body. Scale, weights, and roles mirror the Mantine v9 token layer exactly.</div>
+
+<!-- TYPEFACES -->
+<div class="secn" style="left:82px;top:196px;">01 · Typefaces</div>
+<div class="frame" style="left:80px;top:230px;width:620px;height:300px;">
+  <div class="hd"><span class="t">Sora — Display / Headings</span><span class="k">700 · 800</span></div>
+  <div class="bd">
+    <div class="specimen">Aa</div>
+    <div class="glyphs" style="margin-top:14px;">ABCDEFGHIJKLM abcdefghijklm 0123456789</div>
+    <div class="mono" style="margin-top:12px;">--mantine-font-family-headings · weights 400–800</div>
+  </div>
+</div>
+<div class="frame" style="left:720px;top:230px;width:620px;height:300px;">
+  <div class="hd"><span class="t">Plus Jakarta Sans — UI / Body</span><span class="k">400 · 500 · 600 · 700</span></div>
+  <div class="bd">
+    <div class="specimen" style="font-family:var(--ui);font-weight:700;">Aa</div>
+    <div class="glyphs" style="font-family:var(--ui);margin-top:14px;">ABCDEFGHIJKLM abcdefghijklm 0123456789</div>
+    <div class="mono" style="margin-top:12px;">--mantine-font-family · weights 400–700</div>
+  </div>
+</div>
+
+<!-- HEADING SCALE -->
+<div class="secn" style="left:82px;top:572px;">02 · Heading scale (Sora)</div>
+<div class="frame" style="left:80px;top:606px;width:820px;height:508px;">
+  <div class="hd"><span class="t">Headings — h1…h6</span><span class="k">size / line-height</span></div>
+  <div class="bd" style="padding:8px 24px;">
+    <div class="scale-row"><div class="lbl"><b>h1</b><span class="mono">34 / 1.15</span></div><div class="sample" style="font-size:34px;line-height:1.15;">Power your business</div></div>
+    <div class="scale-row"><div class="lbl"><b>h2</b><span class="mono">27 / 1.2</span></div><div class="sample" style="font-size:27px;line-height:1.2;">Customer experience</div></div>
+    <div class="scale-row"><div class="lbl"><b>h3</b><span class="mono">22 / 1.25</span></div><div class="sample" style="font-size:22px;line-height:1.25;">Live conversations</div></div>
+    <div class="scale-row"><div class="lbl"><b>h4</b><span class="mono">18 / 1.3</span></div><div class="sample" style="font-size:18px;line-height:1.3;">Session details panel</div></div>
+    <div class="scale-row"><div class="lbl"><b>h5</b><span class="mono">15 / 1.35</span></div><div class="sample" style="font-size:15px;line-height:1.35;">Contact information</div></div>
+    <div class="scale-row"><div class="lbl"><b>h6</b><span class="mono">13 / 1.4</span></div><div class="sample" style="font-size:13px;line-height:1.4;">Section label</div></div>
+  </div>
+</div>
+
+<!-- BODY SCALE -->
+<div class="frame" style="left:920px;top:606px;width:420px;height:432px;">
+  <div class="hd"><span class="t">Body / UI (Jakarta)</span><span class="k">font-size tokens</span></div>
+  <div class="bd" style="padding:8px 24px;">
+    <div class="txt-row"><div class="lbl"><b>xl</b><span class="mono">20 / 1.65</span></div><div class="sample" style="font-size:20px;">Lead text</div></div>
+    <div class="txt-row"><div class="lbl"><b>lg</b><span class="mono">17 / 1.6</span></div><div class="sample" style="font-size:17px;">Emphasis</div></div>
+    <div class="txt-row"><div class="lbl"><b>md</b><span class="mono">15 / 1.55</span></div><div class="sample" style="font-size:15px;">Body default</div></div>
+    <div class="txt-row"><div class="lbl"><b>sm</b><span class="mono">13.5 / 1.45</span></div><div class="sample" style="font-size:13.5px;">Secondary</div></div>
+    <div class="txt-row"><div class="lbl"><b>xs</b><span class="mono">12 / 1.4</span></div><div class="sample" style="font-size:12px;">Caption / meta</div></div>
+  </div>
+</div>
+
+<!-- WEIGHTS -->
+<div class="secn" style="left:82px;top:1156px;">03 · Weights &amp; roles</div>
+<div class="frame" style="left:80px;top:1190px;width:820px;height:240px;">
+  <div class="hd"><span class="t">Weights in use</span><span class="k">Sora · Jakarta</span></div>
+  <div class="bd" style="display:flex;align-items:center;justify-content:space-around;">
+    <div class="wt"><span class="g" style="font-weight:400;">Aa</span><span class="n">400 Regular · body</span></div>
+    <div class="wt"><span class="g" style="font-weight:500;">Aa</span><span class="n">500 Medium · labels</span></div>
+    <div class="wt"><span class="g" style="font-weight:600;">Aa</span><span class="n">600 Semibold · UI emphasis</span></div>
+    <div class="wt"><span class="g" style="font-weight:700;">Aa</span><span class="n">700 Bold · headings</span></div>
+    <div class="wt"><span class="g" style="font-weight:800;">Aa</span><span class="n">800 Extrabold · display</span></div>
+  </div>
+</div>
+
+<!-- LETTER-SPACING / roles -->
+<div class="frame" style="left:920px;top:1190px;width:420px;height:262px;">
+  <div class="hd"><span class="t">Tracking</span><span class="k">letter-spacing</span></div>
+  <div class="bd" style="display:flex;flex-direction:column;gap:14px;">
+    <div><div class="disp" style="font-weight:800;font-size:24px;letter-spacing:-0.03em;">Display −3%</div><span class="mono">headings, large Sora</span></div>
+    <div><div style="font-size:15px;letter-spacing:-0.005em;">Body −0.5%</div><span class="mono">default UI / body</span></div>
+    <div><div style="font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint);">Overline +14%</div><span class="mono">section labels, uppercase</span></div>
+  </div>
+</div>
+
+<!-- PAIRING EXAMPLE + RULES -->
+<div class="secn" style="left:82px;top:1494px;">04 · In context &amp; rules</div>
+<div class="frame" style="left:80px;top:1528px;width:620px;height:280px;">
+  <div class="hd"><span class="t">Pairing in context</span><span class="k">example</span></div>
+  <div class="bd">
+    <div style="font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);">Customer Experience Platform</div>
+    <div class="disp" style="font-weight:800;font-size:30px;letter-spacing:-0.02em;margin-top:8px;">Where AI and your teams work as one.</div>
+    <p class="pair" style="margin-top:12px;">auroCX combines agentic AI, omnichannel communication, and a unified agent workspace — set in Plus Jakarta Sans for comfortable reading at body sizes, paired with Sora for confident, geometric headlines.</p>
+  </div>
+</div>
+<div class="frame" style="left:720px;top:1528px;width:620px;height:280px;">
+  <div class="hd"><span class="t">Rules</span><span class="k">do / don’t</span></div>
+  <div class="bd" style="display:flex;flex-direction:column;gap:13px;">
+    <div class="note"><span class="ok">✓</span> Sora for headings/display only; Jakarta for everything ≤ h6 body &amp; UI.</div>
+    <div class="note"><span class="ok">✓</span> Tighten display tracking (−2 to −3%); keep body near-neutral.</div>
+    <div class="note"><span class="ok">✓</span> Use the token scale — don’t invent one-off sizes.</div>
+    <div class="note"><span class="no">✕</span> Don’t set long body copy in Sora, or headings in Jakarta.</div>
+    <div class="note"><span class="no">✕</span> Don’t use weights below 400 or condensed/italic display.</div>
+    <div class="note"><span class="no">✕</span> Don’t drop UI text below 12px (xs floor).</div>
+  </div>
+</div>
+
+</body>
+</html>

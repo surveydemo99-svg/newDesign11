@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>auroCX — Product Overview Deck</title>
+<style>
+deck-stage:not(:defined){visibility:hidden}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+.slide{width:100%;height:100%;position:relative;background:#0d1420;overflow:hidden}
+.slide img{width:100%;height:100%;object-fit:contain;object-position:center;background:#fff}
+.cap{position:absolute;left:48px;bottom:36px;color:#fff;font-family:"Sora",system-ui,sans-serif;font-weight:700;font-size:22px;letter-spacing:-0.01em;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.title-slide{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:linear-gradient(150deg,oklch(0.26 0.025 248),oklch(0.31 0.035 235) 60%,oklch(0.26 0.025 248));color:#fff;text-align:center}
+.title-slide .mark{width:84px;height:84px;border-radius:22px;background:oklch(0.58 0.12 200);display:grid;place-items:center;margin-bottom:28px}
+.title-slide .mark::after{content:"";width:30px;height:30px;border-radius:50% 50% 50% 8px;background:#fff}
+.title-slide h1{font-family:"Sora",system-ui,sans-serif;font-weight:800;font-size:56px;letter-spacing:-0.02em}
+.title-slide p{font-size:20px;opacity:.75;margin-top:14px;font-weight:500}
+</style>
+</head>
+<body>
+<deck-stage width="1920" height="1080">
+<section data-label="Title">
+  <div class="title-slide">
+    <div class="mark"></div>
+    <h1>auroCX</h1>
+    <p>Customer Experience Platform — Product Overview</p>
+  </div>
+</section>
+<section data-label="LiveChats"><div class="slide"><img src="deck-assets/01-slide.png"><span class="cap">LiveChats — real-time conversations, one workspace</span></div></section>
+<section data-label="Tickets"><div class="slide"><img src="deck-assets/02-slide.png"><span class="cap">Tickets — triage, priority, and full context</span></div></section>
+<section data-label="Knowledge"><div class="slide"><img src="deck-assets/kb.png"><span class="cap">Knowledge — documents that power self-serve answers</span></div></section>
+<section data-label="Meeting"><div class="slide"><img src="deck-assets/meeting.png"><span class="cap">Meeting — schedule and run live sessions</span></div></section>
+<section data-label="Teams"><div class="slide"><img src="deck-assets/teams.png"><span class="cap">Teams — manage agents, roles, and departments</span></div></section>
+<section data-label="Reports"><div class="slide"><img src="deck-assets/06-slide.png"><span class="cap">Reports — real-time operational visibility</span></div></section>
+<section data-label="Flow"><div class="slide"><img src="deck-assets/flow.png"><span class="cap">Flow — visual automation, governed AI</span></div></section>
+<section data-label="Settings"><div class="slide"><img src="deck-assets/08-slide.png"><span class="cap">Settings — channels, org, and integrations</span></div></section>
+</deck-stage>
+<script src="deck-stage.js"></script>
+</body>
+</html>

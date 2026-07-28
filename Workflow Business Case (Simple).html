@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Why We Need a Workflow Tool — Simple Version</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+doc-page:not(:defined){visibility:hidden}
+:root{
+--accent:oklch(0.58 0.12 200);--accent-strong:oklch(0.52 0.13 205);--accent-soft:oklch(0.95 0.025 200);--accent-line:oklch(0.86 0.04 200);
+--ink:oklch(0.26 0.02 250);--ink-soft:oklch(0.48 0.015 250);--ink-faint:oklch(0.62 0.012 250);
+--line:oklch(0.92 0.005 250);--surface-2:oklch(0.975 0.004 240);
+--ok:oklch(0.62 0.13 155);
+}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);font-size:14.5px;line-height:1.65}
+a{color:var(--accent-strong)}a:hover{color:var(--accent)}
+h1{font-family:"Sora",sans-serif;font-weight:800;font-size:30px;letter-spacing:-0.02em;line-height:1.15;margin:0 0 6px}
+.subtitle{font-size:15px;color:var(--ink-soft);margin:0 0 6px}
+.meta{font-size:12px;color:var(--ink-faint);font-weight:600;letter-spacing:0.04em;text-transform:uppercase;margin:0 0 26px}
+h2{font-family:"Sora",sans-serif;font-weight:700;font-size:19px;letter-spacing:-0.01em;margin:30px 0 10px;color:var(--ink)}
+h2 .num{color:var(--accent-strong);margin-right:8px}
+h3{font-family:"Sora",sans-serif;font-weight:700;font-size:14.5px;margin:18px 0 6px}
+p{margin:0 0 12px;orphans:3;widows:3}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px;orphans:3;widows:3}
+strong{font-weight:700}
+.lede{font-size:15.5px;color:var(--ink-soft)}
+.callout{break-inside:avoid;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:12px;padding:16px 20px;margin:16px 0;orphans:3;widows:3}
+.callout p{margin:0}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 20px}
+.stat{break-inside:avoid;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface-2)}
+.stat b{display:block;font-family:"Sora",sans-serif;font-weight:800;font-size:24px;letter-spacing:-0.01em;color:var(--accent-strong)}
+.stat span{font-size:12px;color:var(--ink-soft);line-height:1.45;display:block;margin-top:4px}
+table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:13px}
+thead th{text-align:left;font-size:11.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--ink-soft);border-bottom:2px solid var(--accent-line);padding:8px 10px}
+tbody td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody td:first-child{font-weight:700;white-space:nowrap}
+.uc{break-inside:avoid;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:13px 18px;margin:0 0 12px}
+.uc h3{margin:0 0 4px}
+.uc p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.uc .impact{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--ok)}
+.footer-note{font-size:12px;color:var(--ink-faint);border-top:1px solid var(--line);padding-top:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<doc-page size="letter" margin="0.8in">
+<h1>Why We Need a Workflow Tool</h1>
+<p class="subtitle">A simple explanation of what it is, what it does for our customers, and why it matters for auroCX</p>
+<p class="meta">Internal · Product Strategy · July 2026</p>
+
+<p class="lede">Every company has work that repeats every day: approving refunds, checking new customer documents, sorting support requests. Today, people do this work by hand — and every person does it a little differently. A workflow tool lets a company draw these steps once, like a flowchart, and then the system runs them automatically, the same way every time.</p>
+
+<div class="stat-grid">
+<div class="stat"><b>Most</b><span>routine customer requests can be handled start-to-finish without a person</span></div>
+<div class="stat"><b>Faster</b><span>answers for customers — the boring prep work is already done when an agent picks up</span></div>
+<div class="stat"><b>24/7</b><span>the flows keep working at night, on weekends, and during busy spikes</span></div>
+</div>
+
+<h2><span class="num">1.</span>The problem, in plain words</h2>
+<ul>
+<li><strong>Everyone does it differently.</strong> Ask three agents how a refund gets approved and you'll get three answers. There's no single, agreed way.</li>
+<li><strong>Smart people do boring work.</strong> Agents spend their day copying information between screens and asking the same questions — instead of actually helping customers.</li>
+<li><strong>Growth means hiring.</strong> More customers means more requests, which today means more people. That's slow and expensive.</li>
+<li><strong>Mistakes slip through.</strong> When work passes between people by hand, things get missed — deadlines, approvals, follow-ups.</li>
+<li><strong>Changing a process is painful.</strong> Today it means retraining everyone. With a workflow tool, you change the drawing once and everyone follows the new way instantly.</li>
+</ul>
+
+<h2><span class="num">2.</span>What the tool actually does</h2>
+<p>Think of it as a whiteboard where a manager — not a programmer — draws the steps: "when a refund request comes in → check if the order is recent → if yes, approve and email the customer → if no, send it to a person." Once drawn, the system runs it automatically. Our Flow designer in auroCX already does this, and each step can use AI with clear rules about what it's allowed to do.</p>
+<div class="callout"><p><strong>The key point:</strong> companies are excited about AI but scared of it doing the wrong thing. A workflow puts the AI inside guardrails — it can only do the steps it's given, in the order it's given, with the tools it's given. That safety is what big companies will pay for.</p></div>
+
+<h2><span class="num">3.</span>Real examples</h2>
+
+<div class="uc"><h3>Refunds</h3><p>The system checks if the refund qualifies, approves the simple ones itself, and writes the reply to the customer. People only look at the unusual cases.</p><span class="impact">Result: minutes instead of days</span></div>
+
+<div class="uc"><h3>New customer sign-up checks</h3><p>The system reads the uploaded ID documents, runs the required checks, and only sends the suspicious ones to a person. Every step is recorded, which auditors love.</p><span class="impact">Result: customers get started faster, with a full paper trail</span></div>
+
+<div class="uc"><h3>Sorting support requests</h3><p>Every incoming request is read, labeled, and sent to the right team automatically. Simple questions get answered instantly without a person at all.</p><span class="impact">Result: customers wait less, fewer requests end up in the wrong place</span></div>
+
+<div class="uc"><h3>Never missing a deadline</h3><p>The system watches every open request and its promised response time. It reminds the owner before time runs out, and alerts a manager if it does.</p><span class="impact">Result: promises to customers get kept, automatically</span></div>
+
+<div class="uc"><h3>Acting on new sales leads fast</h3><p>When someone shows interest, the system looks up who they are, scores how promising they are, and pings the sales team within seconds — while the person is still interested.</p><span class="impact">Result: more leads turn into customers</span></div>
+
+<div class="uc"><h3>Weekly feedback summary</h3><p>Every week the system gathers all customer ratings and comments, has AI summarize the main themes, and emails a short digest to leadership.</p><span class="impact">Result: leaders see what customers think, with zero manual effort</span></div>
+
+<h2><span class="num">4.</span>Before and after</h2>
+<table>
+<thead><tr><th>Question</th><th>Today (by hand)</th><th>With a workflow tool</th></tr></thead>
+<tbody>
+<tr><td>Cost</td><td>More requests = more hires</td><td>The system absorbs the volume; people handle exceptions</td></tr>
+<tr><td>Quality</td><td>Depends on who's working</td><td>Same steps, same way, every time</td></tr>
+<tr><td>Audits</td><td>Piece it together afterwards</td><td>Every step is automatically recorded</td></tr>
+<tr><td>Changing a process</td><td>Retrain everyone; takes weeks</td><td>Edit the flowchart; live in minutes</td></tr>
+<tr><td>Knowing what's happening</td><td>Gut feel and spreadsheets</td><td>Live numbers: how many ran, how many succeeded, where things get stuck</td></tr>
+<tr><td>Using AI safely</td><td>Risky, unpredictable</td><td>AI works inside guardrails, step by step</td></tr>
+</tbody>
+</table>
+
+<h2><span class="num">5.</span>Why this matters for auroCX</h2>
+<ul>
+<li><strong>Bigger deals.</strong> Chat and ticketing tools are everywhere and cheap. Companies pay serious money for tools that run their operations — this puts us in that conversation.</li>
+<li><strong>Customers stay longer.</strong> Once a company builds its processes in our tool, leaving us means rebuilding everything. That's powerful loyalty.</li>
+<li><strong>A believable AI story.</strong> "AI with guardrails, one step at a time" is much easier for a cautious buyer to say yes to than "trust our chatbot."</li>
+<li><strong>Everything connects.</strong> Flows start from chats, create tickets, book meetings, and feed reports — the workflow tool makes every other part of auroCX more useful.</li>
+</ul>
+
+<h2><span class="num">6.</span>What I'm asking for</h2>
+<p>Treat the workflow tool as a core part of auroCX, not a side feature. Ship the flow designer with the six examples above as ready-made templates, and track two simple numbers: <strong>how many flows each customer publishes</strong>, and <strong>what share of customer requests a flow touches</strong>. If those grow, the value — and our retention — grows with them.</p>
+
+<p class="footer-note">Prepared with the auroCX product team · A more detailed version with industry figures is available: "Workflow Business Case".</p>
+</doc-page>
+<script src="doc-page.js"></script>
+</body>
+</html>

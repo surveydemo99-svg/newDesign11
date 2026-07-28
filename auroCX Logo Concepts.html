@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="design_doc_mode" content="canvas" />
+<title>auroCX — Logo Concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --teal:oklch(0.58 0.12 200);--teal-2:oklch(0.52 0.13 220);--teal-deep:oklch(0.42 0.10 215);
+    --ink:oklch(0.24 0.02 250);--ink-soft:oklch(0.50 0.015 250);--faint:oklch(0.66 0.012 250);
+    --line:oklch(0.90 0.006 250);--paper:oklch(0.995 0.002 250);
+    --dark:oklch(0.20 0.018 250);
+    --font:"Sora",system-ui,sans-serif;--ui:"Plus Jakarta Sans",system-ui,sans-serif;
+  }
+  body{font-family:var(--ui);background:oklch(0.95 0.004 250);color:var(--ink)}
+  .frame{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px oklch(0.3 0.03 250/0.04),0 10px 34px oklch(0.3 0.05 250/0.07)}
+  .card{width:440px;height:310px;display:flex;flex-direction:column}
+  .stage{flex:1;display:flex;align-items:center;justify-content:center;padding:26px}
+  .stage.dark{background:var(--dark)}
+  .stage.tint{background:linear-gradient(140deg,oklch(0.97 0.02 200),oklch(0.96 0.03 220))}
+  .cap{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-top:1px solid var(--line);background:var(--paper)}
+  .cap .n{font-family:var(--font);font-weight:700;font-size:14px;letter-spacing:-0.01em}
+  .cap .d{font-size:11.5px;color:var(--faint);font-weight:600}
+  .split{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto}
+  .split .cap{grid-column:1/-1}
+  .split .stage{border-right:1px solid var(--line)}
+  .split .stage.dark{border-right:1px solid oklch(1 0 0/0.08)}
+
+  /* wordmark base */
+  .wm{font-family:var(--font);font-weight:700;letter-spacing:-0.02em;display:inline-flex;align-items:baseline}
+  .wm .auro{color:var(--ink)}
+  .wm .cx{color:var(--teal)}
+  .dark .wm .auro{color:oklch(0.98 0.005 250)}
+  .lock{display:inline-flex;align-items:center;gap:13px}
+  .stack{display:inline-flex;flex-direction:column;align-items:center;gap:9px}
+
+  .title{position:absolute;font-family:var(--font);font-weight:800;letter-spacing:-0.02em;color:var(--ink)}
+  .sub{position:absolute;font-size:14px;color:var(--ink-soft);line-height:1.5;font-family:var(--ui)}
+  .secn{position:absolute;font-family:var(--font);font-weight:700;font-size:14px;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint)}
+</style>
+</head>
+<body>
+
+<div class="title" style="left:80px;top:60px;font-size:40px;">auroCX — Logo Concepts</div>
+<div class="sub" style="left:82px;top:118px;width:640px;">Eight directions built from the brand vocabulary — conversation, aura/orbit, AI spark, and omnichannel nodes. Each shown on light and dark. Tell me which to refine, combine, or recolor.</div>
+
+<!-- ============ ROW 1 ============ -->
+<div class="secn" style="left:82px;top:210px;">01 · Conversation mark</div>
+
+<!-- 1. Speech-bubble tile (evolution of current) -->
+<div class="frame card split" style="left:80px;top:250px;">
+  <div class="stage">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="14" fill="var(--teal)"/><path d="M15 20.5a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5a4 4 0 0 1-3-4Z" fill="oklch(1 0 0/0.96)"/><circle cx="26" cy="24.5" r="1.9" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="14" fill="var(--teal)"/><path d="M15 20.5a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5a4 4 0 0 1-3-4Z" fill="oklch(1 0 0/0.96)"/><circle cx="26" cy="24.5" r="1.9" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Bubble Tile</span><span class="d">refined current</span></div>
+</div>
+
+<!-- 2. Aura orbit ring -->
+<div class="frame card split" style="left:540px;top:250px;">
+  <div class="stage tint">
+    <div class="lock">
+      <svg width="54" height="54" viewBox="0 0 54 54"><circle cx="27" cy="27" r="22" fill="none" stroke="var(--teal)" stroke-width="3.2"/><path d="M27 5a22 22 0 0 1 19 11" fill="none" stroke="var(--teal-2)" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/><circle cx="27" cy="27" r="7.5" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="lock">
+      <svg width="54" height="54" viewBox="0 0 54 54"><circle cx="27" cy="27" r="22" fill="none" stroke="var(--teal)" stroke-width="3.2"/><path d="M27 5a22 22 0 0 1 19 11" fill="none" stroke="oklch(0.72 0.11 200)" stroke-width="3.2" stroke-linecap="round" opacity="0.7"/><circle cx="27" cy="27" r="7.5" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Aura Orbit</span><span class="d">aura / halo</span></div>
+</div>
+
+<!-- 3. Monogram a -->
+<div class="frame card split" style="left:1000px;top:250px;">
+  <div class="stage">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--teal)"/><stop offset="1" stop-color="var(--teal-2)"/></linearGradient></defs><rect x="2" y="2" width="48" height="48" rx="24" fill="url(#g3)"/><path d="M32 18v16M32 22a7 7 0 1 0 0 8" fill="none" stroke="oklch(1 0 0/0.97)" stroke-width="3.4" stroke-linecap="round"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="24" fill="url(#g3)"/><path d="M32 18v16M32 22a7 7 0 1 0 0 8" fill="none" stroke="oklch(1 0 0/0.97)" stroke-width="3.4" stroke-linecap="round"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Monogram “a”</span><span class="d">app icon ready</span></div>
+</div>
+
+<!-- ============ ROW 2 ============ -->
+<div class="secn" style="left:82px;top:620px;">02 · Aura &amp; AI</div>
+
+<!-- 4. Spark / aura -->
+<div class="frame card split" style="left:80px;top:660px;">
+  <div class="stage">
+    <div class="lock">
+      <svg width="50" height="52" viewBox="0 0 50 52"><path d="M25 4c1.5 8.5 5 12 13.5 13.5C30 19 26.5 22.5 25 31c-1.5-8.5-5-12-13.5-13.5C20 16 23.5 12.5 25 4Z" fill="var(--teal)"/><circle cx="40" cy="38" r="4.5" fill="var(--teal-2)"/><circle cx="12" cy="40" r="3" fill="var(--teal)" opacity="0.6"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="lock">
+      <svg width="50" height="52" viewBox="0 0 50 52"><path d="M25 4c1.5 8.5 5 12 13.5 13.5C30 19 26.5 22.5 25 31c-1.5-8.5-5-12-13.5-13.5C20 16 23.5 12.5 25 4Z" fill="oklch(0.72 0.11 200)"/><circle cx="40" cy="38" r="4.5" fill="var(--teal)"/><circle cx="12" cy="40" r="3" fill="oklch(0.72 0.11 200)" opacity="0.7"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Aura Spark</span><span class="d">AI-forward</span></div>
+</div>
+
+<!-- 5. Concentric aura + wordmark stacked -->
+<div class="frame card split" style="left:540px;top:660px;">
+  <div class="stage tint">
+    <div class="stack">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="26" fill="none" stroke="var(--teal)" stroke-width="2" opacity="0.28"/><circle cx="29" cy="29" r="18" fill="none" stroke="var(--teal)" stroke-width="2.4" opacity="0.55"/><circle cx="29" cy="29" r="9" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:28px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="stack">
+      <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="26" fill="none" stroke="oklch(0.72 0.11 200)" stroke-width="2" opacity="0.35"/><circle cx="29" cy="29" r="18" fill="none" stroke="oklch(0.72 0.11 200)" stroke-width="2.4" opacity="0.65"/><circle cx="29" cy="29" r="9" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:28px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Radiate (stacked)</span><span class="d">centered lockup</span></div>
+</div>
+
+<!-- 6. Node network -->
+<div class="frame card split" style="left:1000px;top:660px;">
+  <div class="stage">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><g stroke="var(--teal)" stroke-width="2.4"><path d="M26 26 12 14M26 26l14-12M26 26 14 40M26 26l14 12" opacity="0.5"/></g><g fill="var(--teal)"><circle cx="12" cy="14" r="4"/><circle cx="40" cy="14" r="4"/><circle cx="14" cy="40" r="4"/><circle cx="40" cy="38" r="4"/></g><circle cx="26" cy="26" r="7" fill="var(--teal-deep)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><g stroke="oklch(0.72 0.11 200)" stroke-width="2.4"><path d="M26 26 12 14M26 26l14-12M26 26 14 40M26 26l14 12" opacity="0.55"/></g><g fill="oklch(0.72 0.11 200)"><circle cx="12" cy="14" r="4"/><circle cx="40" cy="14" r="4"/><circle cx="14" cy="40" r="4"/><circle cx="40" cy="38" r="4"/></g><circle cx="26" cy="26" r="7" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Omni Nodes</span><span class="d">omnichannel</span></div>
+</div>
+
+<!-- ============ ROW 3 ============ -->
+<div class="secn" style="left:82px;top:1030px;">03 · Wordmark-led</div>
+
+<!-- 7. Wordmark with CX pill -->
+<div class="frame card split" style="left:80px;top:1070px;">
+  <div class="stage">
+    <span class="wm" style="font-size:38px;align-items:center;"><span class="auro">auro</span><span style="background:var(--teal);color:#fff;border-radius:11px;padding:2px 12px;margin-left:6px;font-weight:800;">CX</span></span>
+  </div>
+  <div class="stage dark">
+    <span class="wm" style="font-size:38px;align-items:center;"><span class="auro">auro</span><span style="background:var(--teal);color:#fff;border-radius:11px;padding:2px 12px;margin-left:6px;font-weight:800;">CX</span></span>
+  </div>
+  <div class="cap"><span class="n">CX Pill</span><span class="d">wordmark only</span></div>
+</div>
+
+<!-- 7b. CX pill with capital A -->
+<div class="frame card split" style="left:80px;top:1440px;">
+  <div class="stage">
+    <span class="wm" style="font-size:38px;align-items:center;"><span class="auro">Auro</span><span style="background:var(--teal);color:#fff;border-radius:11px;padding:2px 12px;margin-left:6px;font-weight:800;">CX</span></span>
+  </div>
+  <div class="stage dark">
+    <span class="wm" style="font-size:38px;align-items:center;"><span class="auro">Auro</span><span style="background:var(--teal);color:#fff;border-radius:11px;padding:2px 12px;margin-left:6px;font-weight:800;">CX</span></span>
+  </div>
+  <div class="cap"><span class="n">CX Pill · Capital A</span><span class="d">AuroCX</span></div>
+</div>
+
+<!-- 8. Wordmark with dot over-glow + underline -->
+<div class="frame card split" style="left:540px;top:1070px;">
+  <div class="stage">
+    <div class="stack" style="gap:5px;">
+      <span class="wm" style="font-size:38px;"><span class="auro">auro</span><span class="cx">CX</span><span style="width:8px;height:8px;border-radius:50%;background:var(--teal);align-self:flex-start;margin-left:3px;margin-top:6px;"></span></span>
+      <svg width="150" height="8" viewBox="0 0 150 8"><path d="M2 5 Q75 -2 148 5" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="stack" style="gap:5px;">
+      <span class="wm" style="font-size:38px;"><span class="auro">auro</span><span class="cx">CX</span><span style="width:8px;height:8px;border-radius:50%;background:var(--teal);align-self:flex-start;margin-left:3px;margin-top:6px;"></span></span>
+      <svg width="150" height="8" viewBox="0 0 150 8"><path d="M2 5 Q75 -2 148 5" fill="none" stroke="oklch(0.72 0.11 200)" stroke-width="2.5" stroke-linecap="round"/></svg>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Signal Underline</span><span class="d">smile / signal</span></div>
+</div>
+
+<!-- 9. Bubble-dot inside 'o' -->
+<div class="frame card split" style="left:1000px;top:1070px;">
+  <div class="stage">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="var(--teal)" stroke-width="4"/><path d="M20 34v-6l-3-2v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3Z" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="stage dark">
+    <div class="lock">
+      <svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="oklch(0.72 0.11 200)" stroke-width="4"/><path d="M20 34v-6l-3-2v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3Z" fill="var(--teal)"/></svg>
+      <span class="wm" style="font-size:34px;"><span class="auro">auro</span><span class="cx">CX</span></span>
+    </div>
+  </div>
+  <div class="cap"><span class="n">Orbit Chat</span><span class="d">ring + bubble</span></div>
+</div>
+
+<!-- app icon strip -->
+<div class="secn" style="left:82px;top:1810px;">04 · App icons (favicon / avatar)</div>
+<div class="frame" style="left:80px;top:1850px;width:520px;height:150px;">
+  <div class="stage" style="gap:26px;padding:0 30px;">
+    <svg width="72" height="72" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="14" fill="var(--teal)"/><path d="M15 20.5a4 4 0 0 1 4-4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-9l-6 5v-5a4 4 0 0 1-3-4Z" fill="oklch(1 0 0/0.96)"/><circle cx="26" cy="24.5" r="1.9" fill="var(--teal)"/></svg>
+    <svg width="72" height="72" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="24" fill="url(#g3)"/><path d="M32 18v16M32 22a7 7 0 1 0 0 8" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg>
+    <svg width="72" height="72" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="14" fill="var(--dark)"/><path d="M25 12c1.2 6.5 3.8 9 10 10-6.2 1-8.8 3.5-10 10-1.2-6.5-3.8-9-10-10 6.2-1 8.8-3.5 10-10Z" fill="var(--teal)"/></svg>
+    <svg width="72" height="72" viewBox="0 0 52 52"><rect x="2" y="2" width="48" height="48" rx="14" fill="oklch(0.96 0.03 210)"/><circle cx="26" cy="26" r="16" fill="none" stroke="var(--teal)" stroke-width="3"/><circle cx="26" cy="26" r="6" fill="var(--teal)"/></svg>
+  </div>
+  <div class="cap"><span class="n">Icon set</span><span class="d">squircle · circle</span></div>
+</div>
+
+</body>
+</html>
